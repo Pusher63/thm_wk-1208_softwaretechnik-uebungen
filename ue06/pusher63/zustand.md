@@ -1,6 +1,6 @@
 # Zustandsdiagramm eines Zeitfensters
 
-Grundlage ist die unveränderte Handzeichnung `hand-zustand.png` und Beschreibung 4 in `ue06/fall.md`. Die digitale Übertragung und die unten erläuterten Korrekturen wurden mit dem Agenten erstellt.
+Grundlage ist die unveränderte Handzeichnung `hand-zustand.png` und Beschreibung 4 in `ue06/fall.md`.
 
 ```mermaid
 stateDiagram-v2
